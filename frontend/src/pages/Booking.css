@@ -1,0 +1,87 @@
+/* Booking.css */
+
+/* General container styling */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #72c1e9 0%, #e94a4a 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Page title */
+h3.fw-bold {
+  color: #000000;
+  font-size: 1.8rem;
+  letter-spacing: 0.5px;
+}
+
+/* Panel styling */
+.p-3.border.rounded.bg-light.shadow-sm {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.p-3.border.rounded.bg-light.shadow-sm:hover {
+  transform: scale(1.01);
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Inputs */
+input.form-control {
+  border-radius: 8px;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease-in-out;
+}
+
+input.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+  transform: scale(1.02);
+}
+
+/* Checkbox */
+.form-check-label {
+  font-weight: 500;
+  color: #34495e;
+}
+
+/* Buttons */
+button.btn-primary {
+  background-color: #007bff !important;
+  border-color: #007bff !important;
+  color: #fff !important;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+button.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .col-md-6 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  button.btn-primary {
+    width: 100%;
+  }
+}
